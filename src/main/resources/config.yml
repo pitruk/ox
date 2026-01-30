@@ -1,0 +1,53 @@
+times:
+  answer-time: 30
+  wait-after-neutral: 15
+
+bossbar:
+  color: "BLUE"
+  style: "SOLID"
+  format: "<gradient:blue:cyan>Question: <yellow><message>"
+
+actionbar:
+  format: "<gray>Time left: <green>{time}s"
+  players-remaining: "<gray>Players left: <green>{count}"
+
+title:
+  yes:
+    title: "<green>YES"
+    subtitle: "<gray>Correct answer"
+  no:
+    title: "<red>NO"
+    subtitle: "<gray>Correct answer"
+
+messages:
+  question-start: "<green>Starting round! Question: <yellow><question>"
+  time-end: "<red>Time is up!"
+  correct-answer: "<green>Correct answer! Moving on."
+  wrong-answer: "<red>Wrong answer! You are out."
+  no-permission: "<red>You don't have permission for this command."
+  only-player: "<red>This command can only be executed by a player."
+  spawn-set: "<green>OX arena spawn has been set."
+  spawn-not-set: "<red>OX arena spawn is not set! Use /ox setspawn."
+  game-started: "<green>OX game started!"
+  game-stopped: "<red>OX game stopped."
+  game-already-running: "<red>Game is already running!"
+  game-not-running: "<red>Game is not active."
+  no-questions: "<red>No questions in database!"
+  win: "<green>Player <yellow><player><green> wins! Congratulations!"
+  no-winner: "<red>No one won. Game over."
+  answer-reveal: "<green>Correct answer is: <yellow><answer>"
+
+regions:
+  yes: "OX_YES"
+  no: "OX_NO"
+  none: "OX_NONE"
+  fall: "OX_FALL"
+  arena: "OX_ARENA"
+
+spawn:
+  world: "world"
+  x: 0.0
+  y: 0.0
+  z: 0.0
+  yaw: 0.0
+  pitch: 0.0

@@ -1,0 +1,16 @@
+name: ox
+version: 1.0
+main: pl.pitruk.ox.Ox
+api-version: 1.21
+authors: [User]
+description: OX Game Plugin
+depend: [WorldGuard, FastAsyncWorldEdit]
+commands:
+  ox:
+    description: Main command for OX plugin
+    usage: /ox <subcommand>
+    permission: ox.admin
+permissions:
+  ox.admin:
+    description: Admin permission for OX plugin
+    default: op

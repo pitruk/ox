@@ -1,0 +1,10 @@
+questions:
+  1:
+    question: "<gold>Was Minecraft released in 2011?"
+    answer: "YES"
+  2:
+    question: "<red>Do Creepers destroy blocks when exploding in water?"
+    answer: "NO"
+  3:
+    question: "<blue>Do diamonds drop from coal ore?"
+    answer: "NO"
